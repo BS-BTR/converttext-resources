@@ -15,3 +15,13 @@ No ads, no sign-up, and no data collection — just clean, efficient text transf
 
 > Available in 23 languages • Built for clarity, speed, and simplicity
 
+---
+
+### 🧩 Tech Stack
+- Framework: Next.js
+- Languages: TypeScript, JavaScript, HTML, CSS
+- Styling: Tailwind CSS
+- Hosting: Vercel / Cloudflare
+
+### 📄 License
+MIT License — free for personal and educational use.
